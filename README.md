@@ -1,42 +1,62 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExejE2d2JvZzdhZWV6M2t1M3A2dDd2dG9xNmJkb2oxcmU1d2Z5amYyMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5hpueFgs/giphy.gif" width="600" />
+  <img src="https://media.giphy.com/media/2IudUHdI0lDiKsmm_8/giphy.gif" width="500">
 </p>
 
-<h1 align="center">Hi 👋, I'm Rafly Ahmad Muzaki</h1>
-<h3 align="center">A passionate learner exploring the world of web development.</h3>
+<h1 align="center">Hello, I'm Rafly Ahmad Muzaki 👋</h1>
+<h3 align="center">A curious mind exploring the art of code.</h3>
 
 <br>
 
-- 🌱 I’m currently learning **JavaScript and its frameworks**.
-- 👯 I’m looking to collaborate on **simple web projects**.
-- 💬 Ask me about **HTML, CSS, or basic Python**.
-- 📫 How to reach me: **raflyahmadmuzaki14@gmail.com**
-
-<br>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="#" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
-  <a href="#" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
-</p>
-
-<br>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-</p>
-
-<br>
-
-<h3 align="left">My GitHub Stats:</h3>
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=RaflyAhmadMuzaki&show_icons=true&locale=en&theme=tokyonight" alt="raflyahmadmuzaki" />
+  Welcome to my digital corner! I'm currently on an exciting journey to become a developer. Every line of code I write is a step forward in turning ideas into reality.
 </p>
+
+---
+
+### 🚀 My Learning Expedition
+
+- 🌐 **Front-End:** I'm building my foundation with **HTML**, styling with **CSS**, and adding interactivity with **JavaScript**.
+- 🐍 **Back-End & Beyond:** I'm also diving into the versatile world of **Python**.
+- 🌱 **Goal:** To create cool and useful applications while continuously learning new things.
+- 👯 **Collaboration:** Open to collaborating on beginner-friendly projects!
+
+---
+
+### 🛠️ My Current Toolkit
+
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=RaflyAhmadMuzaki&layout=compact&locale=en&theme=tokyonight" alt="raflyahmadmuzaki" />
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/> 
+  </a> 
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/> 
+  </a> 
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/> 
+  </a> 
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/> 
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/> 
+  </a> 
+</p>
+
+---
+
+### 📊 My GitHub Journey So Far
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RaflyAhmadMuzaki&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="rafly's github stats" width="48%">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RaflyAhmadMuzaki&layout=compact&theme=tokyonight" alt="rafly's top languages" width="48%">
+</p>
+
+---
+
+### 📫 Let's Connect!
+
+<p align="center">
+  <a href="#" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram account" height="35" width="35" />
+  </a>
 </p>
