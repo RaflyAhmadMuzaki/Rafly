@@ -44,15 +44,6 @@
 
 ---
 
-### 📊 My GitHub Journey So Far
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RaflyAhmadMuzaki&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="rafly's github stats" width="48%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RaflyAhmadMuzaki&layout=compact&theme=tokyonight" alt="rafly's top languages" width="48%">
-</p>
-
----
-
 ### 📫 Let's Connect!
 
 <p align="center">
